@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  --font-primary: 'Poppins', sans-serif;
+  --font-secondary: 'Montserrat', sans-serif;
+  --blue:#2D336B;
+  --white:#FEFDFE;
+  
+  --gray:#99A1AF;
+}
+
+*{
+font-family: var(--font-primary);
+list-style: none;
+
+
+
+}
+
+body{
+    background-color: #f6f4f0;
+    color: #000000;
+    overflow-x: hidden;
+    
+}
